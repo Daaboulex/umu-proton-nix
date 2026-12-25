@@ -60,7 +60,7 @@
         in
         {
           packages = host.tools // {
-            default = host.tools.umu-proton-x86_64;
+            default = host.tools.umu-proton;
           };
           inherit (host) checks;
         };

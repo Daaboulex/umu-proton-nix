@@ -18,14 +18,14 @@ architecture.
 
 ## What you get
 
-- `umu-proton` is the host's own build, x86_64 or aarch64.
+- `umu-proton` is the host's own build, x86_64 or aarch64. It is also the
+  flake's default package.
 - `umu-proton-x86_64` is the x86_64 tarball on a host of either architecture.
   On aarch64 it is for an x86 Steam client running under FEX. On
   `x86_64-linux` it is the same derivation as `umu-proton`.
 
-`umu-proton-x86_64` is the flake's default package on both systems. Each
-package has two outputs, `out` and `steamcompattool`, in the shape of nixpkgs'
-`proton-ge-bin`.
+Each package has two outputs, `out` and `steamcompattool`, in the shape of
+nixpkgs' `proton-ge-bin`.
 
 ## Install
 

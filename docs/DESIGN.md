@@ -40,8 +40,8 @@ in [.github/update.json](../.github/update.json).
 
 | Attribute | What it is | System |
 |---|---|---|
-| `umu-proton` (`pkgs.umu-proton`) | the host's own build: the x86_64 asset on `x86_64-linux`, the aarch64 asset on `aarch64-linux` | both |
-| `umu-proton-x86_64` (`packages.default`) | the x86_64 tarball on a host of either architecture, for an x86 Steam client running under FEX on aarch64; on `x86_64-linux` the same derivation as `umu-proton` | both |
+| `umu-proton` (`packages.default`, `pkgs.umu-proton`) | the host's own build: the x86_64 asset on `x86_64-linux`, the aarch64 asset on `aarch64-linux` | both |
+| `umu-proton-x86_64` | the x86_64 tarball on a host of either architecture, for an x86 Steam client running under FEX on aarch64; on `x86_64-linux` the same derivation as `umu-proton` | both |
 
 ## Why UMU-Proton next to GE-Proton
 
