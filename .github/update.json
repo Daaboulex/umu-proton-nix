@@ -18,7 +18,7 @@
     "binary": null,
     "check": "eval"
   },
-  "description": "UMU-Proton packaged for NixOS - stock Valve Proton for umu-launcher, rolling latest plus pinned channels",
+  "description": "UMU-Proton packaged for NixOS - Valve's Proton for umu-launcher, rolling latest plus pinned channels",
   "topics": [
     "nix",
     "nixos",

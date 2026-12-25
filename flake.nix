@@ -1,5 +1,5 @@
 {
-  description = "UMU-Proton packaged for NixOS - stock Valve Proton for umu-launcher, rolling latest plus pinned channels, tracking upstream daily";
+  description = "UMU-Proton packaged for NixOS - Valve's Proton for umu-launcher, rolling latest plus pinned channels, tracking upstream daily";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -22,7 +22,7 @@
         attribute = "umu-proton";
         brand = "UMU-Proton";
         homepage = "https://github.com/Open-Wine-Components/umu-proton";
-        description = "UMU-Proton prebuilt Steam Play compatibility tool, stock Valve Proton for umu-launcher";
+        description = "UMU-Proton prebuilt Steam Play compatibility tool, Valve's Proton for umu-launcher";
         license = pkgs.lib.licenses.bsd3;
         sources = import ./sources.nix;
         inherit (pkgs.lib.importJSON ./.github/update.json) majorPattern;

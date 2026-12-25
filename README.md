@@ -2,14 +2,15 @@
 
 [UMU-Proton](https://github.com/Open-Wine-Components/umu-proton) by
 [Open Wine Components](https://github.com/Open-Wine-Components), packaged as a
-Nix flake. UMU-Proton is stock Valve Proton rebuilt to run without Steam via
+Nix flake. UMU-Proton is Valve's Proton rebuilt to run without Steam via
 umu-launcher. The packages go into `programs.steam.extraCompatPackages` or a
 `PROTONPATH`.
 
-Unlike GE-Proton, UMU-Proton carries no wine-staging or protonify patch set.
-Its wine is Valve's submodule pin plus a small enumerated hotfix list. That
-makes it the clean side of an A/B comparison when a GE patch class is suspected
-in a regression.
+Unlike GE-Proton, UMU-Proton applies no wine-staging patches. Its Wine is
+Valve's plus a list of single fixes: workarounds for some games, backports from
+newer Wine, and patches it shares with GE-Proton, such as those for VR outside
+Steam. When a game breaks on GE-Proton and works here, the patches that only
+GE-Proton carries are the first suspects.
 
 The flake fetches upstream's prebuilt release tarballs and compiles nothing.
 Its check builds every channel and reads each `compatibilitytool.vdf`, but it

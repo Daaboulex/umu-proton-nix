@@ -45,9 +45,14 @@ in [.github/update.json](../.github/update.json).
 
 ## Why UMU-Proton next to GE-Proton
 
-Unlike GE-Proton, UMU-Proton carries no wine-staging or protonify patch set:
-its wine is Valve's submodule pin plus a small enumerated hotfix list, which
-makes it the clean A/B arm when a GE patch class is suspected in a regression.
+Unlike GE-Proton, UMU-Proton applies no wine-staging patches. Its Wine is
+Valve's submodule pin plus the fixes that upstream's
+`patches/protonprep-valve-staging.sh` names one by one: workarounds for single
+games, backports from newer Wine, fixes Wine has not merged yet, and patches
+taken from GE-Proton for VR outside Steam and for Le Mans Ultimate.
+
+So it is the comparison when a patch that only GE-Proton carries is suspected in
+a regression. It says nothing about a patch the two share.
 
 ## Channels
 
