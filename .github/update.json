@@ -14,10 +14,6 @@
     "assetSuffix": ".tar.gz",
     "defaultVariant": "x86_64"
   },
-  "verify": {
-    "binary": null,
-    "check": "eval"
-  },
   "description": "UMU-Proton packaged for NixOS - Valve's Proton for umu-launcher, rolling latest plus pinned channels",
   "topics": [
     "nix",
